@@ -1,0 +1,8 @@
+agent_name = "gustavo-demo"
+image = "pluot/gustavo-demo:0.1"
+image_credentials = "dockerhub"
+secret_set = "gustavo-demo-secrets"
+enable_krisp = false
+
+[scaling]
+  min_agents = 1
